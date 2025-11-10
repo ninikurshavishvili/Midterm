@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Midterm</string>
+    <string name="payment_successful" />
+    <string name="cart" />
+    <string name="discusses_the_factors_that_make_a_logo_successful_by_analyzing_the_research_brainstorming_sketching_and_stylistic_experiments_that_led_to_its_development" />
+    <string name="start_shopping" />
+    <string name="oil">\n</string>
+    <string name="this_product_is_very_important_and_most_seller">\n</string>
+    <string name="total">\n\n</string>
+    <string name="subtotal_items" />
+    <string name="place_order" />
+    <string name="offers" />
+    <string name="add_to_cart" />
+    <string name="official_store" />
+</resources>
